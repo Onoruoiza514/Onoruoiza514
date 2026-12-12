@@ -1,10 +1,10 @@
 👋 Hi there! I'm Abdulfaatihi Onoruoiza Tijani
-BSc. Chemical Engineering(In View) | Data Scientist | Machine Learning Engineer | Automation/Web Automation Expert | Generative AI enthusiast | Python Developer
+BSc. Chemical Engineering| Data Scientist | Machine Learning Engineer | Automation/Web Automation Expert | Generative AI enthusiast | Python Developer
 
 Welcome to my corner of GitHub, where engineering meets data, and automation powers innovation.
 
 About Me
-Chemical Engineering Student at the Federal University of Technology Minna, Nigeria.
+Chemical Engineering Graduate at the Federal University of Technology Minna, Nigeria.
 Passionate about leveraging data science and machine learning to solve real-world challenges.
 Specializing in web automation, task automation tools, and creating efficient scripts for modern workflows.
 Exploring the possibilities of machine learning,deep learning in conjunction with generative AI.
